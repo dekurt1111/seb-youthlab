@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ECB Exchange Rates</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .rates-table {
+            margin: 25px auto;
+            border-collapse: collapse;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .rates-table th, .rates-table td {
+            padding: 12px 20px;
+            text-align: right;
+            border: 1px solid #ddd;
+        }
+        .rates-table th {
+            background-color: #e6f0ff;
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            color: #666;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <h2>Euro Reference Exchange Rates (ECB)</h2>
+    <p style="text-align: center;">Latest daily rate (1 EUR) | Historical mean (all available data)</p>
+    <table class="dataframe rates-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Currency Code</th>
+      <th>Rate</th>
+      <th>Mean Historical Rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>USD</td>
+      <td>1.1794</td>
+      <td>1.1823</td>
+    </tr>
+    <tr>
+      <td>SEK</td>
+      <td>10.6735</td>
+      <td>9.6887</td>
+    </tr>
+    <tr>
+      <td>GBP</td>
+      <td>0.8679</td>
+      <td>0.7847</td>
+    </tr>
+    <tr>
+      <td>JPY</td>
+      <td>185.2700</td>
+      <td>131.5839</td>
+    </tr>
+  </tbody>
+</table>
+    <div class="footer">Generated on 2026-02-09</div>
+</body>
+</html>
