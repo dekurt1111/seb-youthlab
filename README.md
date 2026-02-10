@@ -9,6 +9,13 @@ Simple ETL pipeline that fetches and processes Euro reference exchange rates fro
 - Calculates historical mean (over all available data)
 - Saves result as a styled HTML table (`exchange_rates.html`)
 
+# AI Assistance 
+
+ChatGPT 5.2 was used occasionally for general guidance, clarification of requirements and ETL design ideas.
+
+All implementation, code, and final solution were written, tested, and reviewed independently by me.
+
+
 ### Requirements
 - Python 3.10+
 - pandas
